@@ -34,6 +34,7 @@
     "sessions": "bun run index.ts sessions list",
     "typecheck": "bunx tsc --noEmit",
     "test": "bun test"
+   
   },
   "author": "Sayan Senapati <sayansenapati2544@gmail.com>",
   "license": "MIT",
